@@ -1,0 +1,14 @@
+# KiCad
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# FreeCAD
+*.FCBak
+*.FCStd[0-9]*
+
+__pycache__/

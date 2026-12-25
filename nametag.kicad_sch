@@ -1,0 +1,61 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 017afc87-b471-4cfe-8d99-64cef4045f93)
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+
+  (text "NAMETAG\n" (at 110.49 40.64 0)
+    (effects (font (size 10 10)) (justify left bottom))
+    (uuid 5c527cd6-5641-470e-90f2-d2c8c175a9c2)
+  )
+  (text "STM32H7.." (at 53.34 59.69 0)
+    (effects (font (size 4.27 4.27)) (justify left bottom))
+    (uuid 807697af-0663-4afa-974f-283c09571086)
+  )
+  (text "Connectors\n" (at 196.85 59.69 0)
+    (effects (font (size 4.27 4.27)) (justify left bottom))
+    (uuid e36576e7-5cea-46d5-bed6-806a76644b12)
+  )
+
+  (sheet (at 38.1 62.23) (size 53.34 27.94) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid 227e5178-7ff4-4fcf-b093-14d2a93ce997)
+    (property "Sheetname" "mcu" (at 38.1 61.5184 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "mcu.kicad_sch" (at 38.1 90.7546 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "nametag"
+        (path "/017afc87-b471-4cfe-8d99-64cef4045f93" (page "2"))
+      )
+    )
+  )
+
+  (sheet (at 175.26 62.23) (size 74.93 30.48) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid 4684e7f5-5e9c-4791-8e50-e064e91b8550)
+    (property "Sheetname" "conn" (at 175.26 61.5184 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "conn.kicad_sch" (at 175.26 93.2946 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "nametag"
+        (path "/017afc87-b471-4cfe-8d99-64cef4045f93" (page "3"))
+      )
+    )
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

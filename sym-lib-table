@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Nametag_Button")(type "KiCad")(uri "${KIPRJMOD}/components/button/KiCad/RIC11-22S10D5S-TH.kicad_sym")(options "")(descr "RIC11 rotary encoder"))
+  (lib (name "Nametag_USB")(type "KiCad")(uri "${KIPRJMOD}/components/conn/button/2026-12-25_00-46-39.kicad_sym")(options "")(descr "GCT USB4085 USB-C connector"))
+)
