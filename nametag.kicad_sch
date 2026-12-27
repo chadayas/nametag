@@ -21,6 +21,23 @@
     (uuid e36576e7-5cea-46d5-bed6-806a76644b12)
   )
 
+  (sheet (at 55.88 135.89) (size 83.82 34.29) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid))
+    (fill (color 0 0 0 0.0000))
+    (uuid 1dd02e01-a208-4527-bca2-10bb81c5b451)
+    (property "Sheetname" "misc" (at 55.88 135.1784 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "misc.kicad_sch" (at 55.88 170.7646 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "nametag"
+        (path "/017afc87-b471-4cfe-8d99-64cef4045f93" (page "4"))
+      )
+    )
+  )
+
   (sheet (at 38.1 62.23) (size 53.34 27.94) (fields_autoplaced)
     (stroke (width 0.1524) (type solid))
     (fill (color 0 0 0 0.0000))

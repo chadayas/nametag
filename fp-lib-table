@@ -2,4 +2,8 @@
   (version 7)
   (lib (name "Nametag_Button")(type "KiCad")(uri "${KIPRJMOD}/components/button/KiCad/footprints.pretty")(options "")(descr "RIC11 rotary encoder"))
   (lib (name "Nametag_USB")(type "KiCad")(uri "${KIPRJMOD}/components/conn/button/footprints.pretty")(options "")(descr "GCT USB4085 USB-C connector"))
+   (lib (name "Nametag_FPC")(type "KiCad")(uri "${KIPRJMOD}/components/conn/fpc/KiCad/footprints.pretty")(options "")(descr "Amphenol 62684-402100ALF 40-pin ZIF connector"))
+  (lib (name "Nametag_Switch")(type "KiCad")(uri "${KIPRJMOD}/components/button/fsm/KiCad/footprints.pretty")(options "")(descr "FSM14JLH Tactile switch"))
+  (lib (name "Nametag_LED")(type "KiCad")(uri "${KIPRJMOD}/components/led/KiCad/footprints.pretty")(options "")(descr "AA2214SURSK Red LED"))
+  (lib (name "Nametag_Header")(type "KiCad")(uri "${KIPRJMOD}/components/conn/header/KiCad/footprints.pretty")(options "")(descr "M20-9730646 6-pin header"))
 )
