@@ -1,0 +1,18 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid 53fdf6fe-9a7d-4a93-aab9-751aae9cfc58)
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+
+  (global_label "VDD" (shape input) (at 81.28 39.37 0) (fields_autoplaced)
+    (effects (font (size 1.27 1.27)) (justify left))
+    (uuid 34d878f0-39ee-4022-8470-9f52e3aceab0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 87.8938 39.37 0)
+      (effects (font (size 1.27 1.27)) (justify left) hide)
+    )
+  )
+)

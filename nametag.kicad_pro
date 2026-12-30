@@ -323,6 +323,10 @@
     [
       "1dd02e01-a208-4527-bca2-10bb81c5b451",
       "misc"
+    ],
+    [
+      "27f16c78-9afb-414f-af82-b1356994e6b9",
+      "decoup_caps"
     ]
   ],
   "text_variables": {}
